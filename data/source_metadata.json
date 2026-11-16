@@ -23,9 +23,9 @@
     "agency_names": {
       "name": "cde_populations.csv",
       "path": "cde_populations.csv",
-      "revision": "6ddade14fcff33a04224a4a623946937eb5316f7",
+      "revision": "4201799bfe4c899e770a087722d79733b692db4b",
       "source_url": "https://raw.githubusercontent.com/AH-Datalytics/cde-population/master/cde_populations.csv",
-      "md5": "912b767e0faefced4e3cd090c531bb13"
+      "md5": "a17257afe322c9108dab403162949e76"
     }
   }
 }
